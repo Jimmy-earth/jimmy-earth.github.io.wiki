@@ -1,14 +1,15 @@
 In early 2021, Solar Impulse Foundation released its new campaign:
 
-    _Ecology as Driving Force for Economy_
+### Ecology as Driving Force for Economy
 
 Catchy tag-line.  What does it mean?  What does it look like in practice?
 
-##What exactly is an Ecological Economy?
+## What exactly is an Ecological Economy?
     
 If I ask DuckDuckGo (I know, this should be more rigourous, but I'm tryng to get the ball rolling):
 
 > Ecology - The science of the relationships between organisms and their environments.
+
 > Economy - The careful, thrifty management of resources, such as money, materials, or labor
 
 Ok, that's a start! What if we combine the two?  
@@ -30,7 +31,8 @@ If you are familiar with Settlers of Catan, you will be familiar with the kind o
 ### Value Creation in traditionally intangible asset classes: 
 If the meteoric rise of the 'creator economy' has taught us anything, it's that there is an immense appetite built up around ideas, content and learning. Since our bodies became restricted, our brains have become our primary consumer.  The physical/material status signals that drove many of our social & cultural motivations have been sidelined as everybody has been forced to spend more of their lives within a highly localized spatial domain. 
 
-This is a highly unusual situation in the history of humanity.  Never before has such a large proportion of the population been so safe from physical harm while also having the basic needs of our survival provided for.  In the same way that the invention of the washing machine liberated people (disproportionately women) from the toils of domestic duties, the Ecological Economy may lay a pathway to liberating the non-human stakeholders (externalities in economist speak) from the yoke that was placed on it during the industrial revolution.  If the Ecological Economy can accomplish this, a large swath of humanity may be able to climb to the next rung of Maslow's hierarchy.  
+## Historically Speaking
+The lockdowns caused by Covid create a highly unusual situation in the history of humanity.  Never before has such a large proportion of the population been so safe from physical harm while also having the basic needs of our survival provided for.  In the same way that the invention of the washing machine liberated people (disproportionately women) from the toils of domestic duties, the Ecological Economy may lay a pathway to liberating the non-human stakeholders (externalities in economist speak) from the yoke that was placed on it during the industrial revolution. 
 
-##What does this actually look like?
+## What does this actually look like?
 At the most familiar level, a company like ours, after doing what we can to Avoid, Reduce, Reuse & Recycle our way to a low-carbon footprint, can buy Carbon-offsets from carbon-sinking industries such as reforestation.  The proceeds of this transaction are put towards legitimate and independently verified carbon-negative projects,  much like airline miles or credit card points. Combined with transaction-tracking technologies (Ethereum, for example, recently switched to the much lower carbon-intensity Proof-of-Stake algorithm, while it is not yet clear if the network will be able to maintain its integrity in this new form, the potential of this technology is starting to take shape.
