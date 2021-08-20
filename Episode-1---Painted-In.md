@@ -7,9 +7,9 @@ Offenhouse corners a market of two paradigms, constantly at odds with each other
 Cinderella,  The Man and the Satyr
 
 ## Characters
-The Aliquanta - First introduction, have to deal with a ruptured chamber
-Ralph Offenhouse - An expert in stock splits who is using emerging digital technologies to manipulate markets
-Paul Werbos (for his paper Building & Understanding Adaptive Systems)
+- **The Aliquanta** - First introduction, have to deal with a ruptured chamber
+- **Ralph Offenhouse** - An expert in stock splits who is using emerging digital technologies to manipulate markets
+- **Paul Werbos** - Contacted, awaiting response, discussing his paper *"Building & Understanding Adaptive Systems"* an early treatise on Artificial Reinforcement Learning
 
 
 ## Time and place
