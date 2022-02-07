@@ -13,7 +13,7 @@
 - 100 000 Smartening Pills for Season 1 (aggregate cost ~20 000 ETH)
 - Buyers can ‘reserve’ a block of up to 100 pills. Must settle within 3 minutes or the block is released
 
-[The Pill Curve](https://www.jimmy.earth/assets/images/pill_curve.png)
+![The Pill Curve](https://www.jimmy.earth/assets/images/pill_curve.png)
     
     
 
