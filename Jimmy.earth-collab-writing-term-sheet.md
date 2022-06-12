@@ -7,7 +7,7 @@
 
 ## Chain & Frontend implementation
 
-- Via ‘Smartening Pills’ token, minted on the gnosis beacon chain (goes live 1 week before Eth mainnet transition to Beacon)
+- Via ‘Smartening Pills (Or other)’ token, minted on the gnosis beacon chain (goes live 1 week before Eth mainnet transition to Beacon ASPIRATIONAL GOAL)
 - Ideally, Smartening pills will also permit access to online courses and tutorials for community staking programs. Plan to be developed.
 - Other partnerships also possible
 - 100 000 Smartening Pills for Season 1 (aggregate cost ~20 000 ETH)
